@@ -52,6 +52,7 @@ export function Header() {
                 <Menu className="h-5 w-5" />
               </button>
               <nav className="hidden lg:flex items-center gap-8 text-[13px] tracking-[0.15em] uppercase">
+                <Link to="/" className="hover:text-[var(--cocoa)]">Home</Link>
                 <Link to="/collections/$slug" params={{ slug: "all" }} className="hover:text-[var(--cocoa)]">Shop</Link>
                 {nav.map((c) => (
                   <Link key={c.slug} to="/collections/$slug" params={{ slug: c.slug }} className="hover:text-[var(--cocoa)]">
