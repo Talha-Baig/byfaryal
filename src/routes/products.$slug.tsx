@@ -172,10 +172,10 @@ function ProductPage() {
           <div className="flex items-center gap-4">
             <div className="w-24 h-24 bg-white overflow-hidden"><img src={product.image} alt="" className="w-full h-full object-cover" /></div>
             {fbt.map((p) => (
-              <>
-                <Plus key={p.slug + "-p"} className="h-5 w-5" />
-                <div key={p.slug} className="w-24 h-24 bg-white overflow-hidden"><img src={p.image} alt="" className="w-full h-full object-cover" /></div>
-              </>
+              <div key={p.slug} className="flex items-center gap-4">
+                <Plus className="h-5 w-5" />
+                <div className="w-24 h-24 bg-white overflow-hidden"><img src={p.image} alt="" className="w-full h-full object-cover" /></div>
+              </div>
             ))}
           </div>
           <div className="flex-1 text-center lg:text-left">
