@@ -1,11 +1,11 @@
-import brushes from "@/assets/brushes.jpg.asset.json";
-import powder from "@/assets/compact-powder.jpg.asset.json";
-import lashesBrown from "@/assets/lashes-brown.jpg.asset.json";
-import lashesBlack from "@/assets/lashes-black.jpg.asset.json";
-import lipglossBox from "@/assets/lipgloss-box.jpg.asset.json";
-import lipglossBottle from "@/assets/lipgloss-bottle.jpg.asset.json";
-import lipglossPair from "@/assets/lipgloss-pair.jpg.asset.json";
-import liquidLipstick from "@/assets/liquid-lipstick.jpg.asset.json";
+import brushes from "@/assets/brushes.jpg";
+import powder from "@/assets/compact-powder.jpg";
+import lashesBrown from "@/assets/lashes-brown.jpg";
+import lashesBlack from "@/assets/lashes-black.jpg";
+import lipglossBox from "@/assets/lipgloss-box.jpg";
+import lipglossBottle from "@/assets/lipgloss-bottle.jpg";
+import lipglossPair from "@/assets/lipgloss-pair.jpg";
+import liquidLipstick from "@/assets/liquid-lipstick.jpg";
 
 export type Product = {
   slug: string;
@@ -34,8 +34,8 @@ export const products: Product[] = [
     tagline: "Ultra hydrating mirror shine",
     price: 24,
     compareAt: 32,
-    image: lipglossBottle.url,
-    gallery: [lipglossBottle.url, lipglossBox.url, lipglossPair.url],
+    image: lipglossBottle,
+    gallery: [lipglossBottle, lipglossBox, lipglossPair],
     collection: "lips",
     variants: ["Nude Blush", "Rose Petal", "Warm Caramel"],
     rating: 4.9,
@@ -59,8 +59,8 @@ export const products: Product[] = [
     name: "Velvet Matte Liquid Lipstick",
     tagline: "Intense color, weightless matte",
     price: 26,
-    image: liquidLipstick.url,
-    gallery: [liquidLipstick.url],
+    image: liquidLipstick,
+    gallery: [liquidLipstick],
     collection: "lips",
     variants: ["Cinnamon", "Mocha", "Toasted Rose"],
     rating: 4.8,
@@ -84,8 +84,8 @@ export const products: Product[] = [
     name: "Soft Matte Compact Powder",
     tagline: "Flawless airbrush finish",
     price: 28,
-    image: powder.url,
-    gallery: [powder.url],
+    image: powder,
+    gallery: [powder],
     collection: "face",
     variants: ["Fair", "Light", "Medium", "Deep"],
     rating: 4.9,
@@ -110,8 +110,8 @@ export const products: Product[] = [
     tagline: "Six essentials in a leather case",
     price: 89,
     compareAt: 120,
-    image: brushes.url,
-    gallery: [brushes.url],
+    image: brushes,
+    gallery: [brushes],
     collection: "tools",
     variants: ["Onyx / Gold"],
     rating: 5.0,
@@ -134,8 +134,8 @@ export const products: Product[] = [
     name: "Luxe Lashes — Noir",
     tagline: "Bold, wispy, unapologetic",
     price: 18,
-    image: lashesBlack.url,
-    gallery: [lashesBlack.url],
+    image: lashesBlack,
+    gallery: [lashesBlack],
     collection: "eyes",
     variants: ["Noir"],
     rating: 4.7,
@@ -153,8 +153,8 @@ export const products: Product[] = [
     name: "Luxe Lashes — Cocoa",
     tagline: "Soft warmth, everyday flutter",
     price: 18,
-    image: lashesBrown.url,
-    gallery: [lashesBrown.url],
+    image: lashesBrown,
+    gallery: [lashesBrown],
     collection: "eyes",
     variants: ["Cocoa"],
     rating: 4.8,
