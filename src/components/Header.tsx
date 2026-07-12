@@ -109,7 +109,7 @@ export function Header() {
         <div className="fixed inset-0 z-50 bg-[var(--ink)]/60" onClick={() => setMobile(false)}>
           <aside className="bg-[var(--cream)] w-[85%] max-w-sm h-full p-6 flex flex-col gap-6" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between">
-              <img src={logo.url} alt="byfaryal" className="h-14" />
+              <img src={logo.url} alt="byfaryal" className="h-14 w-auto max-w-full" />
               <button onClick={() => setMobile(false)}><X className="h-5 w-5" /></button>
             </div>
             <nav className="flex flex-col gap-4 text-lg">
