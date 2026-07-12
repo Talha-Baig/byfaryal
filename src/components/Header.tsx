@@ -52,6 +52,7 @@ export function Header() {
                 <Menu className="h-5 w-5" />
               </button>
               <nav className="hidden lg:flex items-center gap-8 text-[13px] tracking-[0.15em] uppercase">
+                <Link to="/" className="hover:text-[var(--cocoa)]">Home</Link>
                 <Link to="/collections/$slug" params={{ slug: "all" }} className="hover:text-[var(--cocoa)]">Shop</Link>
                 {nav.map((c) => (
                   <Link key={c.slug} to="/collections/$slug" params={{ slug: c.slug }} className="hover:text-[var(--cocoa)]">
@@ -62,7 +63,7 @@ export function Header() {
             </div>
 
             <Link to="/" className="justify-self-center min-w-0">
-              <img src={logo.url} alt="byfaryal" className="h-16 lg:h-20 w-auto max-w-full" />
+              <img src={logo.url} alt="byfaryal" className="h-14 lg:h-18 w-auto max-w-full" />
             </Link>
 
             <div className="flex items-center gap-1 lg:gap-2 justify-self-end">
@@ -109,10 +110,11 @@ export function Header() {
         <div className="fixed inset-0 z-50 bg-[var(--ink)]/60" onClick={() => setMobile(false)}>
           <aside className="bg-[var(--cream)] w-[85%] max-w-sm h-full p-6 flex flex-col gap-6" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between">
-              <img src={logo.url} alt="byfaryal" className="h-14 w-auto max-w-full" />
+              <img src={logo.url} alt="byfaryal" className="h-12 w-auto max-w-full" />
               <button onClick={() => setMobile(false)}><X className="h-5 w-5" /></button>
             </div>
             <nav className="flex flex-col gap-4 text-lg">
+              <Link to="/" onClick={() => setMobile(false)}>Home</Link>
               <Link to="/collections/$slug" params={{ slug: "all" }} onClick={() => setMobile(false)}>Shop All</Link>
               {nav.map((c) => (
                 <Link key={c.slug} to="/collections/$slug" params={{ slug: c.slug }} onClick={() => setMobile(false)}>{c.name}</Link>
