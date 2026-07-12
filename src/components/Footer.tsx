@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { Instagram, Facebook, Youtube } from "lucide-react";
-import logo from "@/assets/logo.png.asset.json";
+import logo from "@/assets/logo.png";
 
 export function Footer() {
   return (
@@ -8,7 +8,7 @@ export function Footer() {
       <div className="mx-auto max-w-[1400px] px-5 lg:px-10 py-16 lg:py-24">
         <div className="grid gap-12 lg:grid-cols-[1.4fr_1fr_1fr_1fr]">
           <div>
-            <img src={logo.url} alt="byfaryal" className="h-10 w-auto brightness-125" />
+            <img src={logo} alt="byfaryal" className="h-10 w-auto brightness-125" />
             <p className="mt-6 text-sm text-[var(--cream)]/70 max-w-sm leading-relaxed">
               Modern beauty essentials designed with intention. Formulated for real skin, made to move with your daily ritual.
             </p>
