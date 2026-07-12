@@ -114,6 +114,7 @@ export function Header() {
               <button onClick={() => setMobile(false)}><X className="h-5 w-5" /></button>
             </div>
             <nav className="flex flex-col gap-4 text-lg">
+              <Link to="/" onClick={() => setMobile(false)}>Home</Link>
               <Link to="/collections/$slug" params={{ slug: "all" }} onClick={() => setMobile(false)}>Shop All</Link>
               {nav.map((c) => (
                 <Link key={c.slug} to="/collections/$slug" params={{ slug: c.slug }} onClick={() => setMobile(false)}>{c.name}</Link>
