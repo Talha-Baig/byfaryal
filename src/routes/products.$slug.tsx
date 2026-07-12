@@ -61,7 +61,7 @@ function ProductPage() {
           {/* GALLERY */}
           <div className="grid grid-cols-[80px_1fr] gap-4">
             <div className="flex flex-col gap-3">
-              {product.gallery.map((g, i) => (
+              {product.gallery.map((g: string, i: number) => (
                 <button key={i} onClick={() => setImg(g)} className={`aspect-square overflow-hidden bg-[var(--sand)] border ${img === g ? "border-[var(--ink)]" : "border-transparent"}`}>
                   <img src={g} alt="" loading="lazy" className="w-full h-full object-cover" />
                 </button>
@@ -93,7 +93,7 @@ function ProductPage() {
             <div className="mt-8">
               <p className="text-xs tracking-[0.2em] uppercase mb-3">Shade / Variant: <span className="text-[var(--muted-foreground)]">{variant}</span></p>
               <div className="flex flex-wrap gap-2">
-                {product.variants.map((v) => (
+                {product.variants.map((v: string) => (
                   <button
                     key={v}
                     onClick={() => setVariant(v)}
@@ -127,7 +127,7 @@ function ProductPage() {
 
             {/* BENEFITS */}
             <ul className="mt-8 grid grid-cols-2 gap-3">
-              {product.benefits.map((b) => (
+              {product.benefits.map((b: string) => (
                 <li key={b} className="flex items-start gap-2 text-sm">
                   <Check className="h-4 w-4 text-[var(--cocoa)] mt-0.5 shrink-0" /> <span>{b}</span>
                 </li>
@@ -136,8 +136,12 @@ function ProductPage() {
 
             {/* SHIPPING */}
             <div className="mt-8 pt-8 border-t border-[var(--border)] grid grid-cols-3 gap-4 text-xs">
-              {[[Truck, "Free ship $75+"], [RotateCcw, "30-day returns"], [ShieldCheck, "Dermatologist tested"]].map(([Icon, label], i) => (
-                <div key={i} className="flex items-center gap-2">
+              {([
+                { Icon: Truck, label: "Free ship $75+" },
+                { Icon: RotateCcw, label: "30-day returns" },
+                { Icon: ShieldCheck, label: "Dermatologist tested" },
+              ]).map(({ Icon, label }) => (
+                <div key={label} className="flex items-center gap-2">
                   <Icon className="h-4 w-4 text-[var(--cocoa)]" /> <span>{label}</span>
                 </div>
               ))}
