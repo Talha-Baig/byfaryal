@@ -46,7 +46,7 @@ export function Header() {
       <AnnouncementBar />
       <header className="sticky top-0 z-40 bg-[var(--cream)]/95 backdrop-blur border-b border-[var(--border)]">
         <div className="mx-auto max-w-[1400px] px-5 lg:px-10">
-          <div className="grid grid-cols-[auto_1fr_auto] items-center h-16 lg:h-20 gap-4">
+          <div className="grid grid-cols-[auto_1fr_auto] items-center h-18 lg:h-24 gap-4">
             <div className="flex items-center gap-2">
               <button className="lg:hidden -ml-2 p-2" onClick={() => setMobile(true)} aria-label="Menu">
                 <Menu className="h-5 w-5" />
@@ -62,7 +62,7 @@ export function Header() {
             </div>
 
             <Link to="/" className="justify-self-center">
-              <img src={logo.url} alt="byfaryal" className="h-9 lg:h-11 w-auto" />
+              <img src={logo.url} alt="byfaryal" className="h-13 lg:h-16 w-auto" />
             </Link>
 
             <div className="flex items-center gap-1 lg:gap-2 justify-self-end">
