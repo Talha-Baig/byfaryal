@@ -61,8 +61,8 @@ export function Header() {
               </nav>
             </div>
 
-            <Link to="/" className="justify-self-center">
-              <img src={logo.url} alt="byfaryal" className="h-16 lg:h-20 w-auto" />
+            <Link to="/" className="justify-self-center min-w-0">
+              <img src={logo.url} alt="byfaryal" className="h-16 lg:h-20 w-auto max-w-full" />
             </Link>
 
             <div className="flex items-center gap-1 lg:gap-2 justify-self-end">
